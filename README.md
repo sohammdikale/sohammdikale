@@ -1,30 +1,81 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:64B5F6&height=180&section=header&text=Soham%20Dikale&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38)
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:FF512F,50:F09819,100:FF6B6B&height=230&section=header&text=SOHAM%20DIKALE&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Engineering%20intelligence%2C%20one%20model%20at%20a%20time&descAlignY=62&descSize=18" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=2196F3&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;Turning+data+into+intelligent+systems;Build.+Learn.+Improve.+Repeat.)](https://github.com/sohammdikale)
+<a href="https://github.com/sohammdikale">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=2800&pause=800&color=F09819&center=true&vCenter=true&width=700&height=45&lines=%F0%9F%A7%A0+AI+%26+Data+Science+Student;%F0%9F%91%81%EF%B8%8F+Computer+Vision+%7C+NLP+%7C+Deep+Learning;%F0%9F%94%90+Cyber+Security+Double+Minor;%F0%9F%9A%80+Building+real-world+AI+systems;%E2%9C%A8+Build.+Learn.+Improve.+Repeat." alt="Typing animation" />
+</a>
+
+<br/>
+
+![Followers](https://img.shields.io/github/followers/sohammdikale?style=for-the-badge&color=FF512F&labelColor=1a1a1a)
+![Stars](https://img.shields.io/github/stars/sohammdikale?style=for-the-badge&color=F09819&labelColor=1a1a1a)
+![Views](https://komarev.com/ghpvc/?username=sohammdikale&style=for-the-badge&color=FF6B6B&labelColor=1a1a1a&label=VIEWS)
 
 </div>
 
-```python
-class Soham:
-    role     = "AI & Data Science Student | Cyber Security Minor"
-    building = ["Computer Vision", "NLP", "RAG Apps", "ML Systems"]
-    stack    = ["Python", "FastAPI", "Streamlit", "SQL", "PyTorch", "OpenCV"]
-    goal     = "AI/ML Engineer"
-    open_to  = "Collaborations, hackathons, and cool problems"
+---
+
+### 🌅 &nbsp;About Me
+
+> I'm a B.Tech **AI & Data Science** student at **MIT Chhatrapati Sambhajinagar** with a **Cyber Security double minor**. I like turning raw data and rough ideas into working, intelligent software, from video analytics to recommendation systems.
+
+```yaml
+🎓 Education   : B.Tech AI & DS (2nd Year) · CGPA 9.65
+🔭 Focus       : Computer Vision · NLP · RAG · ML Systems
+🔐 Minor       : Cyber Security
+🌱 Exploring   : Generative AI · LLM apps · Secure AI
+🏆 Preparing   : Hackathons (Smart India Hackathon) & placements
+📫 Reach me    : LinkedIn · X · Instagram
 ```
+
+---
+
+### 🔥 &nbsp;Projects I'm Proud Of
+
+| | Project | What it does |
+|:-:|---|---|
+| 🎬 | **AI Video Assistant** | Transcribes, summarizes and lets you *chat* with any video using RAG |
+| 🛡️ | **IBVAP** | Intelligent Border Video Analytics Platform for CCTV, built on FastAPI + Streamlit |
+| 🍽️ | [**NutriMood**](https://github.com/sohammdikale/NutriMood) | ML-powered personalized food recommendations |
+| 🗄️ | **Event & Venue DB** | Full relational database system for event registration and venue management |
+
+---
+
+### ⚡ &nbsp;Tech Arsenal
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-1976D2?style=flat-square&logo=python&logoColor=white)
-![ML](https://img.shields.io/badge/Machine_Learning-2196F3?style=flat-square&logo=tensorflow&logoColor=white)
-![CV](https://img.shields.io/badge/Computer_Vision-64B5F6?style=flat-square&logo=opencv&logoColor=white)
-![Security](https://img.shields.io/badge/Cyber_Security-0D47A1?style=flat-square&logo=hackthebox&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css,sql&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv,sklearn,pandas,numpy&theme=dark" /><br/><br/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,mysql,sqlite,git,github,docker,vscode,linux&theme=dark" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0D47A1?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soham-dikale/)
-[![X](https://img.shields.io/badge/X-Follow-1976D2?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sohammdikale)
+</div>
 
-![Snake](https://raw.githubusercontent.com/sohammdikale/sohammdikale/output/github-contribution-grid-snake.svg)
+---
+
+### 📈 &nbsp;Activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sohammdikale&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&bg_color=00000000&title_color=F09819&icon_color=FF512F&text_color=9CA3AF" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sohammdikale&layout=compact&hide_border=true&langs_count=7&bg_color=00000000&title_color=F09819&text_color=9CA3AF" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sohammdikale&bg_color=00000000&color=F09819&line=FF512F&point=FFFFFF&area=true&hide_border=true" width="100%"/>
+
+<img src="https://raw.githubusercontent.com/sohammdikale/sohammdikale/output/github-contribution-grid-snake.svg" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/soham-dikale/"><img src="https://img.shields.io/badge/LinkedIn-FF512F?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://x.com/sohammdikale"><img src="https://img.shields.io/badge/X-F09819?style=for-the-badge&logo=x&logoColor=white"/></a>
+<a href="https://www.instagram.com/sohammdikale/"><img src="https://img.shields.io/badge/Instagram-FF6B6B?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<a href="https://www.youtube.com/@sohammdikale"><img src="https://img.shields.io/badge/YouTube-FF512F?style=for-the-badge&logo=youtube&logoColor=white"/></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6B6B,50:F09819,100:FF512F&height=110&section=footer" width="100%"/>
 
 </div>
