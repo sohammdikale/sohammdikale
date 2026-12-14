@@ -21,7 +21,7 @@
 > I'm a B.Tech **AI & Data Science** student at **MIT Chhatrapati Sambhajinagar** with a **Cyber Security double minor**. I like turning raw data and rough ideas into working, intelligent software, from video analytics to recommendation systems.
 
 ```yaml
-🎓 Education   : B.Tech AI & DS (2nd Year) · CGPA 9.65
+🎓 Education   : B.Tech AI & DS (PreFinal Year) · CGPA 9.65
 🔭 Focus       : Computer Vision · NLP · RAG · ML Systems
 🔐 Minor       : Cyber Security
 🌱 Exploring   : Generative AI · LLM apps · Secure AI
